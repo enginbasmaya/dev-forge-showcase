@@ -21,6 +21,11 @@ DevForge, geliştiriciler için tasarlanmış modern ve eğlenceli bir "idle cli
 4. **Çoklu Platform Desteği**: Hem web tarayıcılarında sorunsuz çalışır hem de Capacitor altyapısı sayesinde native Android/iOS uygulaması olarak derlenebilir.
 5. **Modern Teknoloji Yığını**: React 19, Zustand (Durum yönetimi), Vite ve Tailwind CSS ile geliştirilmiş yüksek performanslı mimari.
 
+## 🌐 Canlı Web Demo
+
+Aşağıdaki bağlantıyı ziyaret ederek mobil uygulamayı doğrudan web tarayıcınızda test edebilirsiniz:
+[https://dev-forge.enginbasmaya.com.tr/](https://dev-forge.enginbasmaya.com.tr/)
+
 ---
 
 <a name="english"></a>
@@ -39,3 +44,8 @@ DevForge is a modern and engaging idle clicker game designed specifically for de
 3. **Fluid Animations**: Satisfying micro-animations powered by Framer Motion that enhance the clicking experience.
 4. **Cross-Platform Support**: Runs flawlessly in web browsers and can be compiled as a native Android/iOS application using Capacitor.
 5. **Modern Tech Stack**: High-performance architecture built with React 19, Zustand (State Management), Vite, and Tailwind CSS.
+
+## 🌐 Live Web Demo
+
+You can test the mobile application directly in your web browser by visiting the following link:
+[https://dev-forge.enginbasmaya.com.tr/](https://dev-forge.enginbasmaya.com.tr/)
